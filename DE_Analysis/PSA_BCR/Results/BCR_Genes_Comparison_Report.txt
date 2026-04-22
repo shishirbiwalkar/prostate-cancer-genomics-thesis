@@ -1,0 +1,50 @@
+BCR DE GENES COMPARISON REPORT
+Affymetrix Platform Studies vs Our PSA/BCR DE Analysis
+============================================================
+Our DE genes (FDR < 0.05, |log2FC| > 0.3): 42
+Total unique published Affymetrix BCR genes: 46
+Total overlap: 0
+
+Study 1: Decipher 22-Gene Genomic Classifier (Erho et al. 2013, PLoS ONE)
+Platform: Affymetrix Human Exon 1.0 ST array
+Published genes: 22 | Overlap with ours: 0
+Overlapping genes: None
+
+Study 2: Corradi 5-Gene Signature (Corradi et al. 2021, The Prostate)
+Platform: Custom Affymetrix microarray (FFPE, Hartford Hospital cohort, n=606)
+Published genes: 5 | Overlap with ours: 0
+Overlapping genes: None
+
+Study 3: Recurrent BCR-Associated Genes from MSKCC/Taylor Cohort (Taylor et al. 2010, Cancer Cell)
+Platform: Affymetrix Human Exon 1.0 ST array (GSE21032, n=131 RP specimens)
+Published genes: 21 | Overlap with ours: 0
+Overlapping genes: None
+
+============================================================
+OUR 42 NOVEL DE GENES (not in any published list)
+------------------------------------------------------------
+ACTG2, AGR2, ARG2, ASPN, CD163, CD38, CDH1, COX8A, CXCR4, DAD1, DDIT4, DPP4, DUSP1, EGR1, EIF3C, FAM3B, FKBP5, FOS, HSP90AA1, HSPA1A, HSPA1B, JUN, LPCAT3, MGP, MSMB, MT1G, NOP10, NR4A1, OR51E2, PDK4, PLP2, PPDPF, PRAC1, RGS1, RLN1, S100A11, SCD, SERPINE1, SGK1, SLC14A1, SRGN, VMP1
+
+============================================================
+PUBLISHED GENES TRENDING IN OUR DATA (FDR < 0.05, below FC cutoff)
+------------------------------------------------------------
+RHOU            log2FC=+0.258  FDR=9.30e-05
+ANO7            log2FC=-0.246  FDR=2.06e-03
+LASP1           log2FC=-0.083  FDR=1.94e-02
+OXR1            log2FC=+0.072  FDR=8.69e-02
+PCDH7           log2FC=-0.066  FDR=1.09e-01
+ERP44           log2FC=-0.102  FDR=1.20e-01
+CNRIP1          log2FC=-0.036  FDR=1.64e-01
+CENPF           log2FC=+0.043  FDR=1.73e-01
+PTEN            log2FC=+0.070  FDR=2.11e-01
+BAIAP2L2        log2FC=+0.026  FDR=2.74e-01
+FOLH1           log2FC=+0.202  FDR=3.79e-01
+TNFRSF19        log2FC=-0.077  FDR=4.22e-01
+PBX1            log2FC=-0.047  FDR=4.43e-01
+EPPK1           log2FC=-0.062  FDR=4.49e-01
+MYC             log2FC=-0.077  FDR=4.50e-01
+
+============================================================
+PUBLISHED GENES NOT IN OUR EXPRESSION DATA
+------------------------------------------------------------
+GLYATL1P4, KIAA1109, PCAT-32, PCAT-80, TSBP1
