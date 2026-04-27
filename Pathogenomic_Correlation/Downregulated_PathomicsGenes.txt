@@ -1,0 +1,10 @@
+# Downregulated genes (log2FC < 0) from top pathomics correlations
+# Gene	log2FC	Dominant_Correlation_Direction	Datasets
+
+ACTG2	log2FC=-0.312	Correlation=Negative	Datasets=['Histomics', 'Combined', 'Gland']
+AGR2	log2FC=-0.433	Correlation=Positive	Datasets=['Combined', 'Gland', 'Stroma']
+DPP4	log2FC=-0.340	Correlation=Negative	Datasets=['Combined', 'Gland', 'Stroma']
+PLP2	log2FC=-0.357	Correlation=Negative	Datasets=['Histomics', 'Combined', 'Gland']
+PPDPF	log2FC=-0.335	Correlation=Negative	Datasets=['Combined', 'Gland', 'Stroma']
+S100A11	log2FC=-0.390	Correlation=Negative	Datasets=['Combined', 'Gland', 'Stroma']
+SLC14A1	log2FC=-0.384	Correlation=Negative	Datasets=['Combined', 'Gland', 'Stroma']

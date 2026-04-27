@@ -1,0 +1,12 @@
+# Upregulated genes (log2FC > 0) from top pathomics correlations
+# Gene	log2FC	Dominant_Correlation_Direction	Datasets
+
+CD163	log2FC=+0.308	Correlation=Negative	Datasets=['Combined', 'Gland', 'Stroma']
+DUSP1	log2FC=+0.785	Correlation=Negative	Datasets=['Histomics', 'Combined', 'Gland', 'Stroma']
+EGR1	log2FC=+0.784	Correlation=Negative	Datasets=['Histomics', 'Combined', 'Gland', 'Stroma']
+FOS	log2FC=+0.862	Correlation=Negative	Datasets=['Histomics', 'Combined', 'Gland', 'Stroma']
+HSP90AA1	log2FC=+0.303	Correlation=Mixed	Datasets=['Histomics', 'Combined', 'Gland', 'Stroma']
+HSPA1A	log2FC=+0.575	Correlation=Mixed	Datasets=['Histomics', 'Combined', 'Gland', 'Stroma']
+NR4A1	log2FC=+0.355	Correlation=Negative	Datasets=['Histomics', 'Combined', 'Gland', 'Stroma']
+SGK1	log2FC=+0.387	Correlation=Negative	Datasets=['Combined', 'Gland', 'Stroma']
+VMP1	log2FC=+0.362	Correlation=Negative	Datasets=['Gland']
