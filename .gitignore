@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude Code settings
+.claude/
+
+# Confidential patient data files
+Raw_Data/
+Processed_Data/
+
+# Temp files
+*.tmp
+*.log
+~$*
